@@ -11,7 +11,7 @@
 .glazed-hero-grid{align-items:end;margin-bottom:68px}
 .glazed-label{font-size:.72rem;line-height:1.5;font-weight:800;letter-spacing:.17em;text-transform:uppercase;color:#7b4b3e;margin:0 0 23px}
 .glazed-case h1,.glazed-case h2{font-family:inherit;letter-spacing:-.055em;line-height:.98;margin:0;font-weight:650}
-.glazed-case h1{font-size:clamp(3.5rem,7vw,7rem)}.glazed-case h1 em{font-family:Georgia,serif;font-weight:400;color:#9f624d}
+.glazed-case h1{font-size:clamp(3.5rem,7vw,5rem)}.glazed-case h1 em{font-family:Georgia,serif;font-weight:400;color:#9f624d}
 .glazed-case h2{font-size:clamp(2.7rem,5vw,5.2rem);max-width:720px}
 .glazed-case p{font-size:1.04rem;line-height:1.7}
 .glazed-hero-copy p{max-width:490px}.glazed-client{font-size:.85rem!important;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 16px}
