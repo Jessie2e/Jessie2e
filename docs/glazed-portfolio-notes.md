@@ -42,4 +42,12 @@ These are optional enhancements. If supplied, compress each clip for web deliver
 
 ## Launch status
 
-Publication to the established `jessie2e.com` site is approved. The social card was checked locally for readability and safe crop. Production HTTP/MIME/crawler and social debugger checks are pending under `docs/website-launch-checklist.md`. The update preserves The Soda Stop in Selected Work and its existing route, and replaces only its homepage collage window.
+Published to the established `main` branch and Cloudflare Workers production site on November 30, 2026. The final production build for commit `4f1feba` is Ready and serves `https://jessie2e.com/work/glazed-pottery-shop/`. The update preserves The Soda Stop in Selected Work and at its existing route, and replaces only its homepage collage window.
+
+Production verification:
+
+- The homepage, Glazed case study, existing Soda Stop case study, sitemap, and robots file returned HTTP 200. The sitemap includes the Glazed route.
+- The Glazed social image returned HTTP 200 with `image/jpeg`; the hero video returned HTTP 200 with `video/mp4`. The social image was also available to Facebook, X, and LinkedIn crawler user agents.
+- The case study HTML contains its page-specific title, description, canonical HTTPS URL, Open Graph and Twitter/X metadata, absolute HTTPS image URL, descriptive image alt metadata, and the exact footer credit “Designed by 2e Studio.”
+- The 1200 × 630 social card was checked for readability and safe crop. Meta Sharing Debugger fetched the production URL with HTTP 200 and displayed the branded preview, correct canonical URL, title, description, and image. It reported only the optional missing `fb:app_id` warning. X and LinkedIn cache state was not available through their debuggers.
+- The final production CSS bundle is `index-Bk9r7V_U.css`. The wide desktop page at 1506 px has no horizontal overflow and its headline fits on two lines. Local phone, tablet, and desktop layout and interactive control checks passed before publication.
