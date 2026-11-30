@@ -13,6 +13,7 @@ import ErynDavis from './components/ErynDavis.jsx'
 import SarahPickett from './components/SarahPickett.jsx'
 import SudsScissors from './components/SudsScissors.jsx'
 import DCGLandManagement from './components/DCGLandManagement.jsx'
+import GlazedPotteryShop from './components/GlazedPotteryShop.jsx'
 import AlabamaWebsiteDesign from './components/AlabamaWebsiteDesign.jsx'
 import NoFussWebsites from './components/NoFussWebsites.jsx'
 import CustomCursor from './components/CustomCursor.jsx'
@@ -36,6 +37,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/work/sarah-pickett" element={<SarahPickett />} />
         <Route path="/work/suds-scissors" element={<SudsScissors />} />
         <Route path="/work/dcg-land-management" element={<DCGLandManagement />} />
+        <Route path="/work/glazed-pottery-shop" element={<GlazedPotteryShop />} />
 
         <Route
           path="/"

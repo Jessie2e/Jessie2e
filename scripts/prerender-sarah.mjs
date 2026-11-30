@@ -11,6 +11,7 @@ try {
     ['SarahPickett', 'work/sarah-pickett', 'sp-case'],
     ['SudsScissors', 'work/suds-scissors', 'sp-case suds-case'],
     ['DCGLandManagement', 'work/dcg-land-management', 'sp-case dcg-case'],
+    ['GlazedPotteryShop', 'work/glazed-pottery-shop', 'glazed-case'],
     ['WebsiteCare', 'website-care', 'care-guide-page'],
     ['Resources', 'resources', 'resources-page'],
     ['AIDiscoveryGuide', 'resources/ai-discovery-guide', 'ai-discovery-guide'],
