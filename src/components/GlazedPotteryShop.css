@@ -2,6 +2,8 @@
 .glazed-case *{box-sizing:border-box}
 .glazed-case img,.glazed-case video{display:block;max-width:100%;height:auto}
 .glazed-wrap{width:min(1280px,calc(100% - 80px));margin-inline:auto}
+.glazed-case > main > :is(.glazed-hero,.glazed-band,.glazed-mobile-band){width:100%;max-width:none;margin:0;padding-inline:0}
+.glazed-case > main > :is(.glazed-band,.glazed-mobile-band){padding-block:0}
 .glazed-nav{height:76px;padding:0 clamp(24px,5vw,76px);display:flex;align-items:center;justify-content:space-between;background:#fff}
 .glazed-nav a{color:var(--g-ink);text-decoration:none;font-size:.8rem;font-weight:700;letter-spacing:.03em}
 .glazed-nav a:hover,.glazed-text-link:hover{text-decoration:underline;text-underline-offset:4px}
