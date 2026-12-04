@@ -3,7 +3,7 @@
 ## Review state
 
 - Local preview: `http://127.0.0.1:4187/business-solutions/`.
-- Jessie approved publication on December 4, 2026. The page launched from `main` at commit `ab58a31`; a follow-up sets Studio OS example 01 open on initial page load.
+- Jessie approved publication on December 4, 2026. The page launched from `main` at commit `ab58a31`; follow-up commit `a0552a0` sets Studio OS example 01 open on initial page load.
 - The existing homepage inquiry component and its Formspree endpoint were left unchanged. The new page links to that form.
 
 ## Demonstration safety
@@ -25,8 +25,8 @@
 
 ## Production verification — December 4, 2026
 
-- Cloudflare Workers build for `ab58a31` completed successfully. The established `jessie2e.com` site serves the Business Solutions route; Vercel also reported a successful deployment for the same commit, but its deployment URL requires sign-in and was not used as the public destination.
+- Cloudflare Workers builds for `ab58a31` and follow-up `a0552a0` completed successfully. The established `jessie2e.com` site serves the Business Solutions route; Vercel also reported a successful deployment for the initial commit, but its deployment URL requires sign-in and was not used as the public destination.
 - The live page returned HTTP 200 (`text/html`), the social card returned HTTP 200 (`image/png`, 81,456 bytes, 1200 × 630), both MP4s returned HTTP 200 (`video/mp4`), and both posters returned HTTP 200 (`image/jpeg`). The page's initial HTML contains its title, description, canonical URL, Open Graph and Twitter/X tags, absolute HTTPS image URL, image alt text, both descriptive video summaries, and the exact footer credit.
 - `sitemap.xml` and `robots.txt` returned HTTP 200, and the sitemap includes `/business-solutions/`. The live robots file permits search indexing. The `www` page also returned 200 and declares the non-www URL as canonical; neither variant contained a `noindex` tag.
 - Requests identifying as `facebookexternalhit`, `Twitterbot`, and `LinkedInBot` received HTTP 200 for the page and social image. Meta Sharing Debugger fetched the page with response 200 and showed the branded image, correct canonical URL, title, and description. Its only warning was missing `fb:app_id`; no Facebook app ID is configured for this site. X and LinkedIn platform cache state was not verified by a debugger.
-- On the live page, both videos loaded and played muted when their examples opened, and the pause control worked. The phone menu opened, and the inquiry action reached the existing homepage form. No form submission was made, so recipient inbox delivery was not tested. The follow-up default-open behavior is checked locally above and must be rechecked on the final domain after that deployment.
+- On the live page, both videos loaded and played muted when their examples opened, and the pause control worked. The phone menu opened, and the inquiry action reached the existing homepage form. No form submission was made, so recipient inbox delivery was not tested. After the follow-up deployment, a fresh live page load showed Studio OS expanded and playing muted while Moon & Moss stayed closed; this was also checked at phone width in the local preview.
