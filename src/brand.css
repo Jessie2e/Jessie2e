@@ -751,3 +751,6 @@ footer.studio-footer {
 
 /* Keep the case-study credit visible in the compact phone footer. */
 .case-study .studio-footer-brand .studio-footer-credit { display: block; }
+
+/* Keep the studio credit visible across all pages and screen sizes. */
+.studio-footer-brand .studio-footer-credit { display: block; }

@@ -16,6 +16,7 @@ import DCGLandManagement from './components/DCGLandManagement.jsx'
 import GlazedPotteryShop from './components/GlazedPotteryShop.jsx'
 import AlabamaWebsiteDesign from './components/AlabamaWebsiteDesign.jsx'
 import NoFussWebsites from './components/NoFussWebsites.jsx'
+import BusinessSolutions from './components/BusinessSolutions.jsx'
 import CustomCursor from './components/CustomCursor.jsx'
 import './index.css'
 import './brand.css'
@@ -27,6 +28,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
       <CustomCursor />
 
       <Routes>
+        <Route path="/business-solutions" element={<BusinessSolutions />} />
+        <Route path="/business-solutions/" element={<BusinessSolutions />} />
         <Route path="/alabama-website-design" element={<AlabamaWebsiteDesign />} />
         <Route path="/alabama-website-design/" element={<AlabamaWebsiteDesign />} />
         <Route path="/no-fuss-websites" element={<NoFussWebsites />} />

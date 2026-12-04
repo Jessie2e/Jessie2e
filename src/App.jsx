@@ -306,6 +306,7 @@ const endX = -(window.innerWidth * 0.8 + experience.offsetWidth);      const x =
         </div>
       </details>
     </li>
+    <li><a href="/business-solutions/" onClick={() => setIsNavOpen(false)}>Business Solutions</a></li>
     <li><a href="/resources/" onClick={() => setIsNavOpen(false)}>Resources</a></li>
     <li>
       <a href="#about" onClick={() => setIsNavOpen(false)}>
@@ -1075,6 +1076,17 @@ const endX = -(window.innerWidth * 0.8 + experience.offsetWidth);      const x =
 
   </div>
 
+</section>
+
+<section className="home-solutions" aria-labelledby="home-solutions-title">
+  <div>
+    <p className="home-solutions-kicker">BEYOND THE WEBSITE</p>
+    <h2 id="home-solutions-title">Less busywork.<br /><em>More business.</em></h2>
+  </div>
+  <div>
+    <p>When the work behind your website is held together by repeat entry, scattered information, or too many tabs, I can help make the whole process easier. Explore practical automation, custom tools, and clearer reporting built around the way your business works.</p>
+    <a href="/business-solutions/">Explore business solutions <span aria-hidden="true">↗</span></a>
+  </div>
 </section>
 
     {/* About */}

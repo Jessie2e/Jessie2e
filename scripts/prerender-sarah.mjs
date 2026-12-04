@@ -21,6 +21,7 @@ try {
     ['ErynDavis', 'work/eryn-davis', 'eryn-case'],
     ['AlabamaWebsiteDesign', 'alabama-website-design', 'alabama-landing-page'],
     ['NoFussWebsites', 'no-fuss-websites', 'no-fuss-landing-page'],
+    ['BusinessSolutions', 'business-solutions', 'business-solutions'],
   ]) {
     const { default: Page } = await server.ssrLoadModule(`/src/components/${module}.jsx`);
     const rendered = renderToString(createElement(Page));
@@ -30,7 +31,7 @@ try {
     const body = rendered.slice(start);
     let html = template.replace(/<title>[\s\S]*?<\/title>/, '')
       .replace(/<link\b[^>]*rel="canonical"[^>]*>/g, '')
-      .replace(/<meta\b[^>]*(?:name="(?:description|twitter:(?:title|description|image|image:alt))"|property="og:(?:title|description|url|image|image:width|image:height|image:type|image:alt)")[^>]*>/g, '');
+      .replace(/<meta\b[^>]*(?:name="(?:description|twitter:(?:card|title|description|image|image:alt))"|property="og:(?:title|description|url|image|image:width|image:height|image:type|image:alt)")[^>]*>/g, '');
     html = html.replace('</head>', `${head}</head>`).replace('<div id="root"></div>', `<div id="root">${body}</div>`);
     await mkdir(`dist/${path}`, { recursive: true });
     await writeFile(`dist/${path}/index.html`, html);
