@@ -581,7 +581,7 @@ footer.studio-footer {
 .nav-work-menu summary::-webkit-details-marker {display:none;}
 .nav-work-menu summary:focus-visible {outline:2px solid #d7a72c;outline-offset:4px;}
 .nav-work-projects {position:absolute;top:100%;left:-20px;width:230px;padding:12px;background:#fbf8f1;border:1px solid #602b4720;border-radius:16px;box-shadow:0 12px 30px #602b471a;z-index:1500;}
-.nav-work-projects a {display:flex!important;align-items:center;min-height:44px;padding:8px 12px;font-size:14px;border-radius:8px;}
+.nav-work-projects a {display:flex!important;align-items:center;justify-content:center;width:100%;min-height:44px;padding:8px 12px;font-size:14px;text-align:center;border-radius:8px;}
 .nav-work-projects a:hover,.nav-work-projects a:focus-visible {background:#e8ecdf;}
 @media(min-width:721px){.nav-links{gap:clamp(14px,2.2vw,32px);}}
 @media(max-width:800px){.studio-footer-actions{grid-template-columns:1fr;}}
@@ -766,7 +766,7 @@ footer.studio-footer { padding:34px 24px 20px; }
 @media(max-width:800px){.studio-footer-inner{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 22px}.studio-footer-brand{grid-column:1/-1}.studio-footer-actions{grid-column:1}.studio-footer-social{grid-column:2}.studio-footer-notice{grid-column:1/-1;grid-row:auto}.studio-footer-actions{grid-template-columns:1fr}}
 @media(max-width:430px){footer.studio-footer{padding:26px 18px 18px}.studio-footer-inner{gap:15px}.studio-footer-actions a,.studio-footer-social a{font-size:12px}}
 .studio-hero-pricing-link{display:inline-block;margin-top:14px;color:#602b47;font:600 12px/1.5 Inter,sans-serif;text-underline-offset:4px}
-.home-testimonial{background:#f0eee4;padding:clamp(54px,7vw,96px) 24px;color:#302e2d}
+.home-testimonial{width:100%;max-width:none;background:#f0eee4;padding:clamp(54px,7vw,96px) 24px;color:#302e2d}
 .home-testimonial-inner{width:min(1040px,100%);margin:auto}
 .home-testimonial h2{font:400 clamp(32px,4vw,56px)/1.12 Georgia,serif;margin:10px 0 22px;color:#385c35}
 .home-testimonial blockquote{font:400 clamp(23px,3vw,37px)/1.38 Georgia,serif;margin:0 0 24px;max-width:900px}
