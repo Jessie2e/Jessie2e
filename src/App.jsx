@@ -1085,12 +1085,13 @@ const endX = -(window.innerWidth * 0.8 + experience.offsetWidth);      const x =
   <div>
     <p className="home-solutions-kicker">BEYOND THE WEBSITE</p>
     <h2 id="home-solutions-title">Less busywork.<br /><em>More business.</em></h2>
-    <p className="home-solutions-intro">Already have a website? Sometimes a few thoughtful improvements can make all the difference. We can help with those, too.</p>
+    <p className="home-solutions-intro">Your website is just one piece of how your business works. From improving the tools you already use to creating simpler ways to manage everyday tasks, we build practical solutions around what your business actually needs.</p>
     <a href="#project-form">Tell us what you need <span aria-hidden="true">↗</span></a>
   </div>
   <div className="home-solutions-offerings">
-    <div className="home-small-projects-list"><div><span>01</span><h3>Website refreshes</h3><p>Give an existing page or website a fresh look.</p></div><div><span>02</span><h3>Forms & booking</h3><p>Make it easier for customers to reach you or schedule services.</p></div><div><span>03</span><h3>New pages & features</h3><p>Give a new service, product or offering its own space.</p></div><div><span>04</span><h3>Website troubleshooting</h3><p>Resolve layout, mobile and functionality issues.</p></div></div>
-    <p className="home-small-projects-note">These are one-time improvement projects. For recurring updates, explore <a href="/website-care/">Website Care</a>.</p>
+    <div className="home-small-projects-list"><div><span>01</span><h3>Website improvements</h3><p>Refresh an existing website, add new features, or improve the way it works for you and your customers.</p></div><div><span>02</span><h3>Customer &amp; booking systems</h3><p>Simplify inquiries, appointment scheduling, customer information and everyday follow-ups.</p></div><div><span>03</span><h3>Automation &amp; integrations</h3><p>Connect your existing tools, reduce repetitive tasks and explore smarter ways to manage your workflows.</p></div><div><span>04</span><h3>Custom tools &amp; reporting</h3><p>Bring scattered information together with custom business tools, useful dashboards and streamlined reporting.</p></div></div>
+    <p className="home-small-projects-note">Whether you need one small improvement or a more connected system, we'll start with what's slowing you down and explore what makes sense for your business.</p>
+    <p className="home-small-projects-note">For ongoing website updates and maintenance, explore <a href="/website-care/">Website Care</a>.</p>
     <a href="/business-solutions/">Explore business solutions <span aria-hidden="true">↗</span></a>
   </div>
 </section>
