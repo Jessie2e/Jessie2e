@@ -15,7 +15,7 @@ function Browser({ children }) {
 }
 export default function SystemicSolutions() {
   return <div className="sp-case ss-case">
-    <PageMetadata title={title} description={description} path="/work/systemic-solutions/" image="/portfolio/systemic/social.png" imageAlt="Systemic Solutions Therapy homepage with butterfly artwork, featured in a 2e Studio case study" />
+    <PageMetadata title={title} description={description} path="/work/systemic-solutions/" image="/portfolio/systemic/social-v1.png" imageAlt="Systemic Solutions Therapy logo, teal butterfly, and therapy information for Leslie Bratton in Enterprise and Dothan, Alabama" />
     <header className="sp-nav"><a href="/" className="sp-logo"><img src="/2elogo.svg" alt="" />2e Studio</a><a href="/#portfolio">← Back to work</a></header>
     <main>
       <section className="sp-hero sp-wrap"><p className="sp-label">LIVE CLIENT WEBSITE · MARRIAGE & FAMILY THERAPY</p><div className="sp-hero-grid"><h1>A space for change.<br /><em>A gentle way forward.</em></h1><div className="sp-intro"><p className="sp-client">Systemic Solutions Therapy</p><p>A thoughtful digital home for Leslie Bratton, LMFT-A, serving individuals, couples and families in Enterprise and Dothan, Alabama.</p><p>Built around the symbolism of transformation, the website introduces Leslie’s approach to therapy and creates a welcoming path toward an initial conversation.</p><a className="sp-button" href="https://systemicsolutionstherapy.com/" target="_blank" rel="noreferrer">Visit the live website ↗</a></div></div><div className="sp-facts"><div><span>CLIENT</span>Systemic Solutions</div><div><span>ROLE</span>Website design + development</div><div><span>FOCUS</span>Connection · Clarity · Trust</div></div></section>
