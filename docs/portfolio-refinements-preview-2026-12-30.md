@@ -1,4 +1,4 @@
-# Portfolio refinements — local review preview
+# Portfolio refinements — launch verification
 
 Preview: `http://127.0.0.1:4187/` and `http://127.0.0.1:4187/work/systemic-solutions/`
 
@@ -17,9 +17,14 @@ Preview: `http://127.0.0.1:4187/` and `http://127.0.0.1:4187/work/systemic-solut
 
 - Jessie reviewed the local preview and authorized publication on December 30, 2026, including the Systemic Solutions case study. Its client site is live; earlier project notes alone did not establish portfolio approval.
 - Jessie requested removal of the footer credit. That direct request takes precedence over the repository checklist's default credit wording.
-- Complete final-domain HTTP/MIME and crawler checks, social debugger checks where accessible, and live navigation/form checks after deployment. Record those outcomes below.
+- Final-domain and crawler checks are recorded below. The existing inquiry form and Formspree endpoint were preserved; no live inquiry was submitted.
 - Only one genuine client testimonial was found in the existing website code (Sarah Pickett). The homepage uses one verbatim excerpt; additional quotes need verified source wording and permission before they can be added.
 
 ## Production verification
 
-Pending deployment and final-domain checks.
+- Published through the established `main` branch at commit `09b0499` to `https://jessie2e.com/`.
+- On December 30, 2026, the homepage and `https://jessie2e.com/work/systemic-solutions/` returned HTTP 200 as HTML. The case page included its absolute HTTPS canonical URL and Open Graph/Twitter image URLs, descriptive image alt metadata, and no `noindex` directive.
+- `https://jessie2e.com/portfolio/systemic/social-v1.png` returned HTTP 200 as `image/png`, 1200 × 630, 309,182 bytes. The silent case-study video returned HTTP 200 as `video/mp4`. The sitemap returned HTTP 200 and included the case URL; `robots.txt` returned HTTP 200.
+- Facebook, Twitter/X, and LinkedIn crawler user agents each received HTTP 200 HTML for the case page and HTTP 200 `image/png` for its share image. The prerendered title and Twitter image alt metadata were present in their page responses.
+- Meta's Sharing Debugger was inaccessible through the available web tool, so the rendered platform card and any existing social cache could not be inspected or refreshed. For a manual check, enter `https://jessie2e.com/work/systemic-solutions/` in Meta Sharing Debugger or LinkedIn Post Inspector and request a fresh scrape if the prior card remains cached.
+- No live form submission was made, to avoid generating a real inquiry. Local mobile navigation and video playback were checked before launch; a separate production browser interaction check was not performed.
