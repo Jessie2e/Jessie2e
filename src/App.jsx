@@ -302,7 +302,7 @@ const endX = -(window.innerWidth * 0.8 + experience.offsetWidth);      const x =
         <summary>Work <span aria-hidden="true">⌄</span></summary>
         <div className="nav-work-projects">
           <a href="#portfolio" onClick={e => {setIsNavOpen(false);e.currentTarget.closest('details').open=false;}}>All selected work ↗</a>
-          {[['sarah-pickett','Sarah Pickett'],['glazed-pottery-shop','Glazed Pottery Shop'],['suds-scissors','Suds ’n Scissors'],['dcg-land-management','DCG Land Management'],['in-the-woods','In The Woods'],['soda-stop-concept','The Soda Stop'],['susan-ripp','Susan Ripp Art'],['eryn-davis','Eryn Davis']].map(([slug,name]) => <a key={slug} href={`/work/${slug}/`}>{name}</a>)}
+          {[['sarah-pickett','Sarah Pickett'],['systemic-solutions','Systemic Solutions Therapy'],['glazed-pottery-shop','Glazed Pottery Shop'],['suds-scissors','Suds ’n Scissors'],['dcg-land-management','DCG Land Management'],['in-the-woods','In The Woods'],['susan-ripp','Susan Ripp Art'],['eryn-davis','Eryn Davis'],['soda-stop-concept','The Soda Stop']].map(([slug,name]) => <a key={slug} href={`/work/${slug}/`}>{name}</a>)}
         </div>
       </details>
     </li>
@@ -379,9 +379,7 @@ const endX = -(window.innerWidth * 0.8 + experience.offsetWidth);      const x =
         </a>
 
       </div>
-
-
-
+      <a className="studio-hero-pricing-link" href="#contact">Websites from $400 · Explore pricing ↗</a>
     </div>
 
 
@@ -511,7 +509,7 @@ const endX = -(window.innerWidth * 0.8 + experience.offsetWidth);      const x =
     <div className="work-feature-row">
 
     <div className="work-heading">
-      <p className="work-kicker">Selected Work · 01—08</p>
+      <p className="work-kicker">Selected Work · 01—09</p>
 
       <h2>
         Built around the business.
@@ -714,13 +712,17 @@ const endX = -(window.innerWidth * 0.8 + experience.offsetWidth);      const x =
       event.preventDefault();
       event.currentTarget.scrollBy({ left: event.currentTarget.clientWidth * (event.key === 'ArrowRight' ? .8 : -.8), behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
     }}>
+      <article className="secondary-project portfolio-systemic">
+        <a className="project-preview-link" href="/work/systemic-solutions/" aria-label="View Systemic Solutions Therapy case study"><div className="secondary-project-art systemic-project-preview"><div className="systemic-preview-nav"><span className="systemic-preview-brand"><span className="systemic-preview-mark" aria-hidden="true" /><span>Systemic<br />Solutions</span></span><span className="systemic-preview-links">Our approach&nbsp;&nbsp; Therapy&nbsp;&nbsp; Meet Leslie</span><span className="systemic-preview-talk">Let’s talk ↗</span></div><div className="systemic-preview-hero"><div className="systemic-preview-copy"><span className="systemic-preview-place">Serving Enterprise &amp; Dothan, Alabama</span><strong>A little understanding.<br />A new way forward.</strong><span className="systemic-preview-intro">Life can feel complicated. You don’t have to work through it alone.</span><span className="systemic-preview-cta">Find your starting point&nbsp; ↗</span></div><span className="systemic-preview-butterfly" aria-hidden="true" /></div></div></a>
+        <div className="secondary-project-copy"><div className="project-summary-status"><div className="project-status-badge project-status-live">Live Website</div></div><div className="project-meta-row"><span className="project-number">02</span><span className="project-type">Website Design + Development</span></div><h3>Systemic Solutions Therapy</h3><p>A butterfly-led digital home for Leslie Bratton, with a welcoming path from learning about therapy to requesting a callback.</p><div className="work-tags"><span>Web Design</span><span>Responsive Design</span><span>Inquiry UX</span></div><a href="/work/systemic-solutions/" className="work-link">View Case Study <span aria-hidden="true">↗</span></a></div>
+      </article>
       <article className="secondary-project portfolio-glazed">
         <a className="project-preview-link" href="/work/glazed-pottery-shop/" aria-label="View Glazed Pottery Shop case study"><div className="secondary-project-art project-preview-visual">
           <img src="/portfolio/glazed-nav-hero.jpg" alt="Glazed Pottery Shop live storefront with logo, pottery imagery, and shopping introduction" width="1800" height="800" loading="lazy" decoding="async" srcSet="/portfolio/glazed-nav-hero-480.jpg 480w, /portfolio/glazed-nav-hero-900.jpg 900w, /portfolio/glazed-nav-hero.jpg 1800w" sizes="(max-width: 720px) 82vw, (max-width: 1024px) 44vw, 380px" />
         </div></a>
         <div className="secondary-project-copy">
           <div className="project-summary-status"><div className="project-status-badge project-status-live">Live Website</div></div>
-          <div className="project-meta-row"><span className="project-number">02</span><span className="project-type">E-Commerce Design + Development</span></div>
+          <div className="project-meta-row"><span className="project-number">03</span><span className="project-type">E-Commerce Design + Development</span></div>
           <h3>Glazed Pottery Shop</h3>
           <p>A custom storefront for an artisan pottery business, creating an independent brand home and an intuitive way to shop.</p>
           <div className="work-tags"><span>E-Commerce</span><span>Shopify Integration</span><span>Custom Development</span></div>
@@ -734,7 +736,7 @@ const endX = -(window.innerWidth * 0.8 + experience.offsetWidth);      const x =
         </div></a>
         <div className="secondary-project-copy">
           <div className="project-summary-status"><div className="project-status-badge project-status-live">Live Website</div></div>
-          <div className="project-meta-row"><span className="project-number">03</span><span className="project-type">Website Design + Development</span></div>
+          <div className="project-meta-row"><span className="project-number">04</span><span className="project-type">Website Design + Development</span></div>
           <h3>Suds ’n Scissors</h3>
           <p>A first website for grooming, boarding, clear pricing, and easy booking.</p>
           <div className="work-tags"><span>Web Design</span><span>Booking UX</span></div>
@@ -749,7 +751,7 @@ const endX = -(window.innerWidth * 0.8 + experience.offsetWidth);      const x =
         </div></a>
         <div className="secondary-project-copy">
           <div className="project-summary-status"><div className="project-status-badge project-status-live">Live Website</div></div>
-          <div className="project-meta-row"><span className="project-number">04</span><span className="project-type">Website Design + Development</span></div>
+          <div className="project-meta-row"><span className="project-number">05</span><span className="project-type">Website Design + Development</span></div>
           <h3>DCG Land Management LLC</h3>
           <p>A custom website for an Alabama land-management business—built to showcase real projects, explain services clearly, and make requesting an estimate simple.</p>
           <div className="work-tags"><span>Client Project</span><span>Responsive Design</span><span>Estimate Inquiries</span></div>
@@ -772,7 +774,7 @@ const endX = -(window.innerWidth * 0.8 + experience.offsetWidth);      const x =
         <div className="secondary-project-copy">
           <div className="project-summary-status"><div className="project-status-badge project-status-live">Live Website</div></div>
           <div className="project-meta-row">
-            <span className="project-number">05</span>
+            <span className="project-number">06</span>
 
             <span className="project-type">
               Website Design + Development
@@ -800,58 +802,6 @@ const endX = -(window.innerWidth * 0.8 + experience.offsetWidth);      const x =
             View Case Study
             <span aria-hidden="true">↗</span>
           </a>
-        </div>
-
-      </article>
-
-
-      {/* THE SODA STOP — CONCEPT PROJECT */}
-      <article className="secondary-project">
-
-        <a className="project-preview-link" href="/work/soda-stop-concept/" aria-label="View The Soda Stop case study"><div className="secondary-project-art soda-project-visual">
-
-
-
-  <img
-    src="/portfolio/soda-stop-nav-hero.webp"
-    alt="The Soda Stop concept website homepage"
-   width="1800" height="800" decoding="async" loading="lazy" srcSet="/portfolio/soda-stop-nav-hero-480.webp 480w, /portfolio/soda-stop-nav-hero-900.webp 900w, /portfolio/soda-stop-nav-hero.webp 1800w" sizes="(max-width: 720px) 82vw, (max-width: 1024px) 44vw, 380px"  />
-
-</div></a>
-
-        <div className="secondary-project-copy">
-          <div className="project-summary-status"><div className="project-status-badge project-status-concept">Concept Project</div></div>
-
-          <div className="project-meta-row">
-            <span className="project-number">06</span>
-
-            <span className="project-type">
-              Concept Soda Shop Design
-            </span>
-          </div>
-
-          <h3>The Soda Stop</h3>
-
-          <p>
-            A fictional Smith Lake-area soda-shop concept showing how a custom
-            website can turn a small business' personality, menu, and
-            customer experience into a memorable digital brand.
-          </p>
-
-          <div className="work-tags">
-            <span>Brand Direction</span>
-            <span>Web Design</span>
-            <span>Development</span>
-          </div>
-
-          <a
-  href="/work/soda-stop-concept/"
-  className="work-link"
->
-  View Concept
-  <span aria-hidden="true">↗</span>
-</a>
-
         </div>
 
       </article>
@@ -956,10 +906,63 @@ const endX = -(window.innerWidth * 0.8 + experience.offsetWidth);      const x =
 
       </article>
 
+      {/* THE SODA STOP — CONCEPT PROJECT */}
+      <article className="secondary-project">
+
+        <a className="project-preview-link" href="/work/soda-stop-concept/" aria-label="View The Soda Stop case study"><div className="secondary-project-art soda-project-visual">
+
+
+
+  <img
+    src="/portfolio/soda-stop-nav-hero.webp"
+    alt="The Soda Stop concept website homepage"
+   width="1800" height="800" decoding="async" loading="lazy" srcSet="/portfolio/soda-stop-nav-hero-480.webp 480w, /portfolio/soda-stop-nav-hero-900.webp 900w, /portfolio/soda-stop-nav-hero.webp 1800w" sizes="(max-width: 720px) 82vw, (max-width: 1024px) 44vw, 380px"  />
+
+</div></a>
+
+        <div className="secondary-project-copy">
+          <div className="project-summary-status"><div className="project-status-badge project-status-concept">Concept Project</div></div>
+
+          <div className="project-meta-row">
+            <span className="project-number">09</span>
+
+            <span className="project-type">
+              Concept Soda Shop Design
+            </span>
+          </div>
+
+          <h3>The Soda Stop</h3>
+
+          <p>
+            A fictional Smith Lake-area soda-shop concept showing how a custom
+            website can turn a small business' personality, menu, and
+            customer experience into a memorable digital brand.
+          </p>
+
+          <div className="work-tags">
+            <span>Brand Direction</span>
+            <span>Web Design</span>
+            <span>Development</span>
+          </div>
+
+          <a
+  href="/work/soda-stop-concept/"
+  className="work-link"
+>
+  View Concept
+  <span aria-hidden="true">↗</span>
+</a>
+
+        </div>
+
+      </article>
+
+
     </div>
 
   </div>
 </section>
+<section className="home-testimonial" aria-labelledby="home-testimonial-title"><div className="home-testimonial-inner"><p className="work-kicker">A CLIENT'S WORDS</p><h2 id="home-testimonial-title">A smoother way to get online.</h2><blockquote>“She took what felt like an overwhelming task and made the whole process simple and stress-free.”</blockquote><p>Sarah Pickett · Voice & Speech Services <a href="/work/sarah-pickett/">Read the case study ↗</a></p></div></section>
 
 {/* Why 2e */}
 <section id="services" className="why-2e">
@@ -1082,9 +1085,12 @@ const endX = -(window.innerWidth * 0.8 + experience.offsetWidth);      const x =
   <div>
     <p className="home-solutions-kicker">BEYOND THE WEBSITE</p>
     <h2 id="home-solutions-title">Less busywork.<br /><em>More business.</em></h2>
+    <p className="home-solutions-intro">Already have a website? Sometimes a few thoughtful improvements can make all the difference. We can help with those, too.</p>
+    <a href="#project-form">Tell us what you need <span aria-hidden="true">↗</span></a>
   </div>
-  <div>
-    <p>When the work behind your website is held together by repeat entry, scattered information, or too many tabs, I can help make the whole process easier. Explore practical automation, custom tools, and clearer reporting built around the way your business works.</p>
+  <div className="home-solutions-offerings">
+    <div className="home-small-projects-list"><div><span>01</span><h3>Website refreshes</h3><p>Give an existing page or website a fresh look.</p></div><div><span>02</span><h3>Forms & booking</h3><p>Make it easier for customers to reach you or schedule services.</p></div><div><span>03</span><h3>New pages & features</h3><p>Give a new service, product or offering its own space.</p></div><div><span>04</span><h3>Website troubleshooting</h3><p>Resolve layout, mobile and functionality issues.</p></div></div>
+    <p className="home-small-projects-note">These are one-time improvement projects. For recurring updates, explore <a href="/website-care/">Website Care</a>.</p>
     <a href="/business-solutions/">Explore business solutions <span aria-hidden="true">↗</span></a>
   </div>
 </section>
@@ -1220,7 +1226,7 @@ const endX = -(window.innerWidth * 0.8 + experience.offsetWidth);      const x =
 
       <p className="contact-editorial-intro">
         One clear price for your website build, with managed care available after launch.
-        Your scope sets the price: pages, content, and features. Tell me what you have in mind, and I’ll recommend a scope with a clear quote.
+        Your scope sets the price: pages, content, and features. Small improvements and more complex builds are welcome. Tell me what you have in mind, and I’ll recommend a scope with a clear quote.
       </p>
 
       <div className="builder-price-guide" aria-label="Typical website pricing">
@@ -1234,6 +1240,7 @@ const endX = -(window.innerWidth * 0.8 + experience.offsetWidth);      const x =
         ))}
       </div>
 
+      <p className="custom-proof">For an example of a custom e-commerce build, <a href="/work/glazed-pottery-shop/">explore Glazed Pottery Shop ↗</a></p>
       <details className="builder-price-details package-explainer">
         <summary>Pages, sections, and what your build includes</summary>
         <p>A page has its own address, like /about. A homepage can contain About, Services, and FAQ sections and still count as one page. A fuller About page is an additional page because it needs its own layout and testing. Long pages and complex features can also take more work.</p>

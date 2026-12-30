@@ -754,3 +754,56 @@ footer.studio-footer {
 
 /* Keep the studio credit visible across all pages and screen sizes. */
 .studio-footer-brand .studio-footer-credit { display: block; }
+/* Compact three-column studio footer. */
+footer.studio-footer { padding:34px 24px 20px; }
+.studio-footer-inner { grid-template-columns:minmax(210px,1.45fr) minmax(260px,1.5fr) minmax(145px,.7fr); align-items:start; gap:24px 48px; }
+.studio-footer-brand p { max-width:260px; margin-top:9px; }
+.studio-footer-actions,.studio-footer-social { grid-column:auto; grid-row:auto; justify-content:flex-start; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 18px; }
+.studio-footer-social { grid-template-columns:1fr; }
+.studio-footer-actions strong,.studio-footer-social strong { grid-column:1/-1; font-size:11px; letter-spacing:.15em; text-transform:uppercase; margin-bottom:7px; }
+.studio-footer-actions a,.studio-footer-social a { min-height:32px; line-height:1.4; }
+.studio-footer-notice { grid-column:1/-1; grid-row:auto; padding-top:15px; border-top:1px solid #dfd6d5; }
+@media(max-width:800px){.studio-footer-inner{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 22px}.studio-footer-brand{grid-column:1/-1}.studio-footer-actions{grid-column:1}.studio-footer-social{grid-column:2}.studio-footer-notice{grid-column:1/-1;grid-row:auto}.studio-footer-actions{grid-template-columns:1fr}}
+@media(max-width:430px){footer.studio-footer{padding:26px 18px 18px}.studio-footer-inner{gap:15px}.studio-footer-actions a,.studio-footer-social a{font-size:12px}}
+.studio-hero-pricing-link{display:inline-block;margin-top:14px;color:#602b47;font:600 12px/1.5 Inter,sans-serif;text-underline-offset:4px}
+.home-testimonial{background:#f0eee4;padding:clamp(54px,7vw,96px) 24px;color:#302e2d}
+.home-testimonial-inner{width:min(1040px,100%);margin:auto}
+.home-testimonial h2{font:400 clamp(32px,4vw,56px)/1.12 Georgia,serif;margin:10px 0 22px;color:#385c35}
+.home-testimonial blockquote{font:400 clamp(23px,3vw,37px)/1.38 Georgia,serif;margin:0 0 24px;max-width:900px}
+.home-testimonial-inner>p:last-child{font-size:13px}.home-testimonial a{color:inherit;margin-left:15px;text-underline-offset:3px}
+.home-small-projects-list{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.home-small-projects-list>div{border-top:1px solid #bdb3ad;padding:19px 0 24px}
+.home-small-projects-list span{font-size:11px;color:#925b74}
+.home-small-projects-list h3{font:400 clamp(22px,2.2vw,29px)/1.2 Georgia,serif;margin:7px 0;color:#602b47}
+.home-small-projects-list p{font:13px/1.6 Inter,sans-serif;margin:0}
+.home-small-projects-note{border-top:1px solid #bdb3ad;padding-top:13px!important;font-size:12px!important}
+.home-small-projects-note a,.custom-proof a{color:inherit;text-underline-offset:3px}
+.custom-proof{font-size:13px;line-height:1.6;margin:8px 0 20px}
+#contact .custom-proof,#contact .custom-proof a{color:#d8edcf}
+.home-solutions{align-items:start!important;gap:clamp(32px,5vw,72px)!important}
+.home-solutions .home-solutions-intro{max-width:430px;margin:22px 0 0}
+.home-solutions .home-small-projects-list{gap:0 18px}
+.home-solutions .home-small-projects-list>div{border-color:#b6c7b1;padding:10px 0 18px}
+.home-solutions .home-small-projects-list span{color:#526a54}
+.home-solutions .home-small-projects-list h3{font-size:clamp(20px,2.2vw,27px)}
+.home-solutions .home-small-projects-list p{font-size:13px;line-height:1.55}
+.home-solutions .home-small-projects-note{margin:0 0 7px;border-color:#b6c7b1}
+.home-solutions .home-small-projects-note a{display:inline;min-height:0;margin:0;font-weight:inherit}
+.home-solutions-offerings>a:last-child{margin-top:8px}
+.nf-project-status{display:inline-block;font-size:11px;text-transform:uppercase;letter-spacing:.12em;margin:2px 0 8px}
+/* Compose the client’s existing logo mark and butterfly into the same wide
+   image stage as the other portfolio cards. Both remain fully visible. */
+#portfolio .portfolio-systemic .systemic-project-preview{display:flex;flex-direction:column;container-type:inline-size;background:#e7f0f2!important}
+.systemic-preview-nav{height:19%;min-height:0;display:flex;align-items:center;justify-content:space-between;gap:2cqw;padding:0 4cqw;background:#f9faf9;color:#13475d;font:1.6cqw/1.2 Arial,sans-serif;white-space:nowrap}
+.systemic-preview-brand{display:flex;align-items:center;gap:1cqw;font:3.2cqw/.9 Georgia,serif;letter-spacing:-.04em}
+.systemic-preview-mark{display:block;flex:none;width:7cqw;height:7cqw;background:url('/portfolio/systemic/preview-mark.png') center/contain no-repeat}
+.systemic-preview-talk{border-bottom:1px solid #13475d;padding-bottom:.6cqw}
+.systemic-preview-hero{display:grid;grid-template-columns:58% 42%;align-items:center;flex:1;min-height:0;padding:2cqw 3.5cqw;background:#e7f0f2;color:#13475d}
+.systemic-preview-copy{display:flex;flex-direction:column;align-items:flex-start;gap:1.1cqw;min-width:0;position:relative;z-index:1}
+.systemic-preview-place{font:1.45cqw/1.2 Arial,sans-serif;letter-spacing:.03em}
+.systemic-preview-copy strong{font:5.5cqw/1.02 Georgia,serif;letter-spacing:-.04em;white-space:nowrap}
+.systemic-preview-intro{font:2cqw/1.35 Arial,sans-serif;max-width:28cqw}
+.systemic-preview-cta{display:inline-flex;padding:1.3cqw 1.7cqw;background:#08475c;color:#fff;font:1.8cqw/1.2 Arial,sans-serif}
+.systemic-preview-butterfly{display:block;width:100%;height:100%;min-height:0;background:url('/portfolio/systemic/preview-butterfly.webp') center/contain no-repeat}
+@media(max-width:800px){.home-solutions .home-solutions-intro{margin-top:14px}.home-solutions .home-small-projects-list{margin-top:18px}}
+@media(max-width:520px){.home-small-projects-list{grid-template-columns:1fr 1fr;gap:0 14px}.home-small-projects-list h3{font-size:20px}.home-small-projects-list p{font-size:12px}.home-testimonial a{display:block;margin:6px 0}}

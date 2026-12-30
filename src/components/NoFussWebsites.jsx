@@ -323,7 +323,7 @@ export default function NoFussWebsites() {
                     </div>
                     <h3>In The Woods Dog Training</h3>
                     <p>
-                      A rustic-modern website that organizes training programs, transparent pricing, and client intake into a fast, mobile-friendly experience that saves hours of phone intake every week.
+                      A rustic-modern website that organizes training programs, transparent pricing, and client intake in a fast, mobile-friendly experience.
                     </p>
                     <a href="/work/in-the-woods/" className="nf-portfolio-card-link">
                       View Case Study <span aria-hidden="true">↗</span>
@@ -353,6 +353,7 @@ export default function NoFussWebsites() {
                       <span className="nf-portfolio-vibe">Artful, Elegant & Quiet</span>
                     </div>
                     <h3>Susan Ripp Art</h3>
+                    <span className="nf-project-status">In development</span>
                     <p>
                       A tranquil visual gallery highlighting original watercolor collections, workshop schedules, and student courses, designed with generous white space and responsive elegance.
                     </p>

@@ -3,7 +3,7 @@ export const PROJECT_TIERS = {
   simple: { rank: 0, key: 'simple', label: 'Simple Site', range: '$400–$550', description: 'Usually 1–2 pages with straightforward content and a standard inquiry form.' },
   business: { rank: 1, key: 'business', label: 'Business Site', range: '$650–$1,000', description: 'Usually 3–5 pages, or a smaller site with a standard booking or newsletter connection.' },
   expanded: { rank: 2, key: 'expanded', label: 'Expanded Site', range: '$1,100–$1,800', description: 'Larger sites, several connections, substantial content, or more involved setup and testing.' },
-  custom: { rank: 3, key: 'custom', label: 'Custom Build', range: 'Scoped individually', description: 'Ecommerce, memberships, publishing systems, migrations, and custom functionality need a project-specific quote.' },
+  custom: { rank: 3, key: 'custom', label: 'Custom Build', range: 'Scoped individually', description: 'Custom e-commerce, advanced features, integrations, and business tools are scoped to your needs with clear deliverables and pricing.' },
 };
 
 export const CARE_PLANS = [

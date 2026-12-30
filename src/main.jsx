@@ -17,6 +17,7 @@ import GlazedPotteryShop from './components/GlazedPotteryShop.jsx'
 import AlabamaWebsiteDesign from './components/AlabamaWebsiteDesign.jsx'
 import NoFussWebsites from './components/NoFussWebsites.jsx'
 import BusinessSolutions from './components/BusinessSolutions.jsx'
+import SystemicSolutions from './components/SystemicSolutions.jsx'
 import CustomCursor from './components/CustomCursor.jsx'
 import './index.css'
 import './brand.css'
@@ -38,6 +39,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/resources/ai-discovery-guide" element={<AIDiscoveryGuide />} />
         <Route path="/website-care" element={<WebsiteCare />} />
         <Route path="/work/sarah-pickett" element={<SarahPickett />} />
+        <Route path="/work/systemic-solutions" element={<SystemicSolutions />} />
+        <Route path="/work/systemic-solutions/" element={<SystemicSolutions />} />
         <Route path="/work/suds-scissors" element={<SudsScissors />} />
         <Route path="/work/dcg-land-management" element={<DCGLandManagement />} />
         <Route path="/work/glazed-pottery-shop" element={<GlazedPotteryShop />} />

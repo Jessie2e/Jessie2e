@@ -11,7 +11,7 @@ for(const url of urls){
  assert.equal((html.match(/<h1\b/g)||[]).length,1,`${url.pathname}: H1 count`);
  const desc=[...html.matchAll(/<meta\b[^>]*name="description"[^>]*content="([^"]*)"/g)];assert.equal(desc.length,1,`${url.pathname}: description count`);assert(desc[0][1].length>50);
  const canon=[...html.matchAll(/<link\b[^>]*rel="canonical"[^>]*href="([^"]+)"/g)];assert.equal(canon.length,1);assert.equal(canon[0][1],url.href);
- assert(html.includes('Designed by 2e Studio'));
+ assert(html.includes('studio-footer'),`${url.pathname}: footer`);
  for(const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)){JSON.parse(m[1]);schemas++;}
  for(const m of html.matchAll(/<(img|source|a)\b[^>]*(?:src|href)="(\/[^"?#]*)[^\"]*"/g)){
   const path=decodeURI(m[2]);const target='dist'+path;
