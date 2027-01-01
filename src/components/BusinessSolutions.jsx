@@ -85,7 +85,7 @@ export default function BusinessSolutions() {
   }, []);
 
   return <div className="business-solutions">
-    <PageMetadata title="Small Business Automation & Custom Software | 2e Studio" description="Small business automation, custom business software, dashboards, and connected websites built around real workflows. Explore practical 2e Studio demos." path="/business-solutions/" image="/business-solutions-social-v1.png" imageAlt="2e Studio Business Solutions social card with the words Less busywork. More business. and a bird carrying an inquiry to its next step." />
+    <PageMetadata title="Small Business Automation & Custom Software | 2e Studio" description="Small business automation, custom business software, dashboards, and connected websites built around real workflows. Explore practical 2e Studio demos." path="/business-solutions/" />
     <a className="bs-skip" href="#bs-main">Skip to content</a>
     <header className="bs-nav"><a className="bs-brand" href="/"><img src="/2elogo.svg" alt="" />2e Studio</a><button className="bs-menu-toggle" type="button" aria-expanded={menuOpen} aria-controls="bs-nav-links" onClick={() => setMenuOpen(value => !value)}>{menuOpen ? 'Close' : 'Menu'} <span aria-hidden="true">{menuOpen ? '×' : '+'}</span></button><nav id="bs-nav-links" className={menuOpen ? 'bs-nav-links bs-open' : 'bs-nav-links'} aria-label="Main navigation"><a href="/#portfolio">Work</a><a href="/alabama-website-design/">Web Design</a><a href="/business-solutions/" aria-current="page">Business Solutions</a><a href="/resources/">Resources</a><a href="/#about">About</a><a className="bs-nav-cta" href="/#contact">Get Started ↗</a></nav></header>
     <main id="bs-main">

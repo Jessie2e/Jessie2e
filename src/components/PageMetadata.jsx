@@ -1,9 +1,9 @@
 import { useEffect } from 'react';
-export default function PageMetadata({ title, description, path, image = '/social-share.png', imageAlt }) {
+export default function PageMetadata({ title, description, path, image = '/2e-studio-social-v1.jpg', imageAlt }) {
   const url = `https://jessie2e.com${path}`;
   const imageUrl = `https://jessie2e.com${image}`;
   const imageType = /\.jpe?g$/i.test(image) ? 'image/jpeg' : 'image/png';
-  const resolvedImageAlt = imageAlt ?? `Social sharing preview for ${title}`;
+  const resolvedImageAlt = imageAlt ?? (image === '/2e-studio-social-v1.jpg' ? '2e Studio bird artwork beside the words Look better online. Run better behind the scenes. Custom websites. Smarter systems. Affordable support.' : `Social sharing preview for ${title}`);
   useEffect(() => {
     document.title = title;
     const values = { 'meta[name="description"]': description, 'link[rel="canonical"]': url, 'meta[property="og:title"]': title, 'meta[property="og:description"]': description, 'meta[property="og:url"]': url, 'meta[property="og:image"]': imageUrl, 'meta[property="og:image:type"]': imageType, 'meta[property="og:image:alt"]': resolvedImageAlt, 'meta[name="twitter:card"]': 'summary_large_image', 'meta[name="twitter:title"]': title, 'meta[name="twitter:description"]': description, 'meta[name="twitter:image"]': imageUrl, 'meta[name="twitter:image:alt"]': resolvedImageAlt };
